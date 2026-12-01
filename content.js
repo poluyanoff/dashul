@@ -35,6 +35,7 @@ window.QUEST_CONTENT = {
       intro: {
         name: 'Ленни', icon: 'medium/family',
         image: 'assets/lenni-intro.png',
+        imageScale: 1.22,
         title: 'Мам, мам, это Лэнни!',
         subtitle: '(Часто дышит)',
       },
