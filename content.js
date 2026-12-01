@@ -56,6 +56,7 @@ window.QUEST_CONTENT = {
     {
       intro: {
         name: 'Джуна', icon: 'medium/family',
+        image: 'assets/juna-intro.png',
         title: 'Мам, это Джуназес',
         subtitle: 'Твоя нелюбимая дочь. Теперь моя очередь',
       },
@@ -68,6 +69,7 @@ window.QUEST_CONTENT = {
       },
       success: {
         name: 'Джуна', icon: 'medium/family',
+        image: 'assets/juna-success.png',
         title: 'Спасибо за честность',
         subtitle: 'Твой подарочек в папиных журналах. Не благодари ;)',
       },
