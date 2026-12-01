@@ -11,6 +11,7 @@ window.QUEST_CONTENT = {
     {
       intro: {
         name: 'Жупа', icon: 'medium/family',
+        image: 'assets/zhupa-intro.png',
         title: 'Мам, привет!',
         subtitle: 'Это я, Жуп. У нас с братвой есть несколько вопросов к тебе',
       },
@@ -23,6 +24,7 @@ window.QUEST_CONTENT = {
       },
       success: {
         name: 'Жупа', icon: 'medium/family',
+        image: 'assets/zhupa-success.png',
         title: 'Именно столько любви и обнимашек я готова принять',
         subtitle: 'От меня тебя ждет подарочек. Загляни в свою дорожную сумку',
       },
