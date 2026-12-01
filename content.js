@@ -34,6 +34,7 @@ window.QUEST_CONTENT = {
     {
       intro: {
         name: 'Ленни', icon: 'medium/family',
+        image: 'assets/lenni-intro.png',
         title: 'Мам, мам, это Лэнни!',
         subtitle: '(Часто дышит)',
       },
@@ -47,6 +48,7 @@ window.QUEST_CONTENT = {
       },
       success: {
         name: 'Ленни', icon: 'medium/family',
+        image: 'assets/lenni-success.png',
         title: 'Отличная память!',
         subtitle: 'Одобрительно облизываюсь. Открой шкаф, там за Papito лежит мой пдарок',
       },
