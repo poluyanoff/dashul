@@ -90,7 +90,7 @@ window.QUEST_CONTENT = {
         kind: 'single',
         title: 'Куда идем сегодня вечером?',
         description: 'Без Ленни, ВДВОЕМ',
-        options: ['Лейзи кофе', 'Гады крабы и вино', 'Gavi', 'Супра', 'Custo', 'Forest'],
+        options: ['Мимоза', 'Нигора', 'Gavi', 'Neoni', 'Custo', 'Forest'],
         correct: 2,
       },
       success: {
