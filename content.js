@@ -82,6 +82,7 @@ window.QUEST_CONTENT = {
     {
       intro: {
         name: 'Костян', icon: 'medium/family',
+        image: 'assets/kostyan-intro.png',
         title: 'Привет, это Костян',
         subtitle: 'Финальный вопрос. Я в тебя верю',
       },
@@ -94,6 +95,7 @@ window.QUEST_CONTENT = {
       },
       success: {
         name: 'Костян', icon: 'medium/family',
+        image: 'assets/kostyan-success.png',
         title: 'План идеальный',
         subtitle: 'Увидимся вечером. С днём рождения, любимая!',
       },
@@ -111,6 +113,7 @@ window.QUEST_CONTENT = {
     retry: 'Попробовать снова',
     final: {
       name: 'Вся семья', icon: 'medium/family',
+      image: 'assets/final-family.png',
       title: 'С днем рождения, Дашулик!',
       subtitle: 'Мы тебя очень любим. Пусть впереди будет больше дней, которые захочется запоминать вместе.',
     },
